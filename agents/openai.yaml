@@ -1,0 +1,7 @@
+interface:
+  display_name: "IELTS Study Tutor"
+  short_description: "雅思备考陪练，覆盖听说读写、写作口语纠错和进度追踪"
+  default_prompt: "Use $ielts-study-tutor to start an IELTS study session and track my weak areas."
+
+policy:
+  allow_implicit_invocation: true
